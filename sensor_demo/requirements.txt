@@ -1,6 +1,0 @@
-# Tested with Python 3.12 (64-bit). nuscenes-devkit 1.2.0 needs numpy < 2.
-nuscenes-devkit==1.2.0
-ultralytics==8.4.267
-ncnn==1.0.20261020
-pnnx==20261020
-imageio-ffmpeg
